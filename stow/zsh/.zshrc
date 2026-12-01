@@ -40,6 +40,10 @@ export PATH="$PATH:$ANDROID_HOME/emulator"
 export PATH="$PATH:/home/smaugthur/OTHERS/MyDocs/INBOX/DataGrip-2024.2.2/bin/"
 export PATH="$PATH:/home/smaugthur/OTHERS/ghcup/bin"
 
+# pnpm global installs
+export PNPM_HOME="$HOME/.local/share/pnpm"
+export PATH="$PNPM_HOME/bin:$PATH"
+
 # Enable FZF mappings
 source /usr/share/fzf/key-bindings.zsh
 source /usr/share/fzf/completion.zsh
